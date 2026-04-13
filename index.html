@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Blog preview card</title>
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="boody">
+    <div class="cont">
+      <div class="top">
+        <img class="ima" src="assets/images/illustration-article.svg" alt="" />
+      </div>
+      <div class="bottom">
+        <div class="pot"><p>Learning</p></div>
+        <p>Published 21 Dec 2023</p>
+        <h2>HTML & CSS foundations</h2>
+        <p>
+          These languages are the backbone of every <br />
+          website, defining structure, content, and <br />
+          presentation.
+        </p>
+        <div class="bow">
+          <img class="imma" src="assets/images/image-avatar.webp" alt="" />
+          <p>Greg Hooper</p>
+        </div>
+      </div>
+    </div>
+    <script>
+      let bdd = document.querySelector(".boody");
+      bdd.style.backgroundColor = "yellow";
+      bdd.style.display = "flex";
+      bdd.style.alignItems = "center";
+      bdd.style.justifyContent = "center";
+      let con = document.querySelector(".cont");
+      con.style.backgroundColor = "white";
+      con.style.padding = "15px";
+      con.style.display = "flex";
+      con.style.flexDirection = "column";
+      con.style.borderRadius = "20px";
+      let topp = document.querySelector(".top");
+      let bot = document.querySelector(".bottom");
+      let bo = document.querySelector(".bow");
+      bo.style.display = "flex";
+      bo.style.flexDirection = "row";
+      bo.style.alignItems = "center";
+      bo.style.justifyContent = "start";
+      bo.style.gap = "5px";
+      let bob = document.querySelector(".imma");
+      bob.style.width = "30px";
+      bob.style.height = "30px";
+      let po = document.querySelector(".pot");
+      po.style.backgroundColor = "yellow";
+      po.style.display = "flex";
+      po.style.alignItems = "center";
+      po.style.justifyContent = "center";
+      po.style.width = "100px";
+      po.style.height = "30px";
+      po.style.borderRadius = "5px";
+      po.style.fontWeight = "bold";
+    </script>
+  </body>
+</html>
